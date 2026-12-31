@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude Keystore-encrypted MCP tokens because Android Keystore keys do not transfer across devices or reinstalls -->
+    <exclude domain="sharedpref" path="shizuku_edge_mcp_prefs.xml" />
+    <exclude domain="database" path="shizuku_edge.db-wal" />
+    <exclude domain="database" path="shizuku_edge.db-shm" />
+</full-backup-content>

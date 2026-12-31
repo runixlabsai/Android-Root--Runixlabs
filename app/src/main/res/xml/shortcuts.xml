@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shortcut_health_check"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_health_short"
+        android:shortcutLongLabel="@string/shortcut_health_long">
+        <intent
+            android:action="com.aistudio.shizukuedge.shortcut.HEALTH_CHECK"
+            android:targetPackage="com.aistudio.shizukuedge.kydw"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_perf_mode"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_perf_short"
+        android:shortcutLongLabel="@string/shortcut_perf_long">
+        <intent
+            android:action="com.aistudio.shizukuedge.shortcut.PERFORMANCE_MODE"
+            android:targetPackage="com.aistudio.shizukuedge.kydw"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_open_mcp"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_mcp_short"
+        android:shortcutLongLabel="@string/shortcut_mcp_long">
+        <intent
+            android:action="com.aistudio.shizukuedge.shortcut.OPEN_MCP"
+            android:targetPackage="com.aistudio.shizukuedge.kydw"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+</shortcuts>

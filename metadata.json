@@ -1,0 +1,7 @@
+{
+  "name": "Android-Root--Runixlabs",
+  "description": "Adaptive Android orchestrator bridging Shizuku, Magisk/KernelSU/APatch, Termux, and a hardened MCP Hub with safety guards, live telemetry, and local AI diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Android-Root--Runixlabs</string>
+    <string name="widget_edge_description">Shows detected device, tuning mode, and active privilege backend.</string>
+    <string name="widget_title_text">ANDROID-ROOT--RUNIXLABS</string>
+    <string name="widget_detecting_device">Detecting device…</string>
+    <string name="widget_default_mode">Auto-Adjust</string>
+    <string name="widget_default_backend">Sandbox</string>
+    <string name="tile_mcp_label">MCP Hub</string>
+    <string name="shortcut_health_short">Health Check</string>
+    <string name="shortcut_health_long">Run Environment Health Check</string>
+    <string name="shortcut_perf_short">Perf Mode</string>
+    <string name="shortcut_perf_long">Switch to Performance Mode</string>
+    <string name="shortcut_mcp_short">MCP Hub</string>
+    <string name="shortcut_mcp_long">Open MCP Hub Bridge</string>
+</resources>
